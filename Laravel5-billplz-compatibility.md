@@ -23,8 +23,8 @@ But in **Billplz v3**, you have extra parameter `description`
              ->description('bill description');  // new required parameters in v3
 });
 ```
-
 > * metadata is no longer exists in v3 api, you are required to refactor them to remove the dependency.
+  
 
 ##### - Response changes
 You used to determine and retrieves api response from Billplz endpoint by doing as follow in `Cyvelnet/Laravel5-billplz`,
@@ -47,3 +47,9 @@ but now you have to do like this
         $apiResponse = $response->toArray();   // alternatively you can call toJson, getRawBillplzResponse($assoc = 'true or false')
     }
 ```
+
+#### - Configuration changes
+
+* Once you have installed the package, kindly backup your existing `billplz.php` in `config` directory
+* Issue a `php artisan vendor:publish --provider="Cyvelnet\LaravelBillplz\LaravelBillplzServiceProvider` to get the new `billplz.php` publish to your configuration directory.
+* Enjoy your Billplz v3
