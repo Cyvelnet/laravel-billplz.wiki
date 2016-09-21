@@ -47,8 +47,7 @@ but now you have to do like this
         $apiResponse = $response->toArray();   // alternatively you can call toJson, getRawBillplzResponse($assoc = 'true or false')
     }
 ```
-
-#### - Configuration changes
+##### - Configuration changes
 
 * Once you have installed the package, kindly backup your existing `billplz.php` in `config` directory
 * Issue a `php artisan vendor:publish --provider="Cyvelnet\LaravelBillplz\LaravelBillplzServiceProvider` to get the new `billplz.php` publish to your configuration directory.
